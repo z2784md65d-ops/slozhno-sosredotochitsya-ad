@@ -121,7 +121,7 @@
 }
 
 .header__title {
-  text-shadow: 4px 4px 0 var(--accent-color);
+  margin-inline-start: calc(-1 * var(--page-padding));
 }
 
 .header__description {
@@ -315,12 +315,21 @@
   }
 
   .content__section_reason,
-.content__section_advice {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
+  .content__section_advice {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 
-.content__section_reason .section__cards,
-.content__section_advice .section__cards {
-  grid-column: span 2;
-}
+  .content__section_reason .section__cards,
+  .content__section_advice .section__cards {
+    grid-column: span 2;
+  }
+
+  .content__section_factors .section__cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .header__title,
+  .footer__title {
+    text-shadow: 4px 4px 0 #ff0070;
+  }
 }

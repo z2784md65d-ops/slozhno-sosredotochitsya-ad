@@ -10,6 +10,7 @@
   --button-hover-color: rgb(255 0 112 / 0.4);
   --corner-color: #ff0070;
   --rec-display: flex;
+  --title-shadow-color: #ff0070;
 
   color-scheme: dark;
 }

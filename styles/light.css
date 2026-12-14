@@ -9,6 +9,7 @@
   --button-color: #353430;
   --button-hover-color: rgb(50 49 45 / 0.4);
   --corner-color: #353430;
+  --title-shadow-color: #ff0070;
   --rec-display: none;
 
   color-scheme: light;
@@ -27,6 +28,7 @@
     --button-hover-color: rgb(50 49 45 / 0.4);
     --corner-color: #353430;
     --rec-display: none;
+    --title-shadow-color: #ff0070;
 
     color-scheme: light;
   }
